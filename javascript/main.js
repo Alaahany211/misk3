@@ -271,7 +271,7 @@
     document.getElementById('checkoutWhatsappBtn').addEventListener('click', () => {
         if (cart.length === 0) { alert("السلة فارغة"); return; }
         let phone = document.getElementById('whatsappNumber').value.trim();
-        if (!phone) phone = "201234567890";
+        if (!phone) phone = "201098626918";
         let cleaned = phone.replace(/[^0-9+]/g, '');
         if (!cleaned.startsWith('+')) { if (cleaned.startsWith('0')) cleaned = '20' + cleaned.substring(1); if (!cleaned.startsWith('20')) cleaned = '20' + cleaned; cleaned = '+' + cleaned; }
         let message = `🛍️ *طلب جديد من Misk*%0a%0a`;
