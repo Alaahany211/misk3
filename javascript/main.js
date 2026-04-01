@@ -73,9 +73,9 @@
         "زجاجة أنيقة (بيضاوية)": "img/special.jpg"
     };
     const concImages = {
-        "70% كحول / 30% عطر": "https://images.pexels.com/photos/1044619/pexels-photo-1044619.jpeg?auto=compress&cs=tinysrgb&w=150&h=150&fit=crop",
-        "50% كحول / 50% عطر": "https://images.pexels.com/photos/1394188/pexels-photo-1394188.jpeg?auto=compress&cs=tinysrgb&w=150&h=150&fit=crop",
-        "40% كحول / 60% عطر": "https://images.pexels.com/photos/1149607/pexels-photo-1149607.jpeg?auto=compress&cs=tinysrgb&w=150&h=150&fit=crop"
+        "70% كحول / 30% عطر": "img/1.png",
+        "50% كحول / 50% عطر": "img/1.png",
+        "40% كحول / 60% عطر": "img/1.png"
     };
     // صور احتياطية
     function getSafeImageUrl(type, key) {
